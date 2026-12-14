@@ -4,3 +4,14 @@
 @media(max-width:700px){html{scroll-padding-top:25px}main,.header,footer{width:calc(100% - 40px)}.header{height:auto;min-height:88px;flex-wrap:wrap;padding:16px 0;gap:10px}.wordmark{font-size:32px}.header nav{order:3;width:100%;justify-content:space-between;gap:12px;padding-top:6px;font-size:13px}.resume-link{margin-left:auto;font-size:13px}.hero{grid-template-columns:1fr;padding:45px 0;gap:40px}.hero .eyebrow{font-size:10px}h1{font-size:64px;margin-top:17px}.hero-subtitle{font-size:43px}.intro{font-size:16px}.portrait{width:min(320px,85%);margin:0 auto}.portrait-frame{height:370px}.portrait-flower{font-size:70px;right:-23px}.interests{padding:22px 0}.interests p{font-size:22px;line-height:1.7}.interests p span{margin:0 5px}.section{padding-top:65px}.section-heading{margin-bottom:28px;align-items:start;flex-direction:column;gap:15px}.section-heading>p br{display:none}h2{font-size:46px}.section-heading .eyebrow{font-size:10px}.research-item,.experience-row{grid-template-columns:1fr;gap:20px;padding:27px 0}.item-meta{flex-direction:row;align-items:center;justify-content:space-between;gap:10px;font-size:12px}.item-meta .eyebrow{margin:0;font-size:10px}h3{font-size:22px}.project-grid{grid-template-columns:1fr;gap:24px}.project-wide{grid-column:auto;grid-template-columns:1fr}.project-wide .project-art{height:200px;min-height:0}.project-copy{padding:24px}.toolbox{padding:25px}.toolbox-grid{grid-template-columns:1fr;gap:23px}.writing-item{grid-template-columns:1fr;gap:10px}.writing-item h3{font-size:27px}.read-label{padding-top:0}.contact{margin-top:65px;padding:45px 18px}.contact h2{font-size:46px}.contact-email{font-size:clamp(13px,4.1vw,19px)}footer{flex-wrap:wrap;gap:8px;padding:25px 0}footer span:nth-child(2){order:3;flex-basis:100%}footer a{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 @media print{body{background:white;font-size:11pt}.header nav,.hero-links,.portrait-flower,.project-art,.contact,footer,.social-links,.resume-link{display:none}main,.header{width:100%}.header{height:60px}.hero{padding:25px 0;gap:25px}h1{font-size:45px}.hero-subtitle{font-size:30px}.portrait-frame{height:230px}.section{padding-top:30px}.section-heading{margin-bottom:20px}h2{font-size:32px}.project,.research-item,.experience-row,.writing-item{break-inside:avoid}.project-wide{display:block}a{color:inherit}.toolbox{background:none;border:1px solid #ddd}}
+
+/* Align descriptive paragraphs consistently across the portfolio. */
+.intro,
+.item-body > p:not(.status):not(.subtitle),
+.project-copy > p:not(.status):not(.stack):not(.project-subtitle),
+.experience-row > div > p:not([class]),
+.writing-item p {
+  text-align: justify;
+  text-align-last: left;
+  hyphens: auto;
+}
